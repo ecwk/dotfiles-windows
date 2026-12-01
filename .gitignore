@@ -1,0 +1,4 @@
+/.backups/
+*.local.ps1
+*.local.json
+*.bak
